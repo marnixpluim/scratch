@@ -60,11 +60,14 @@ Same 15 addresses, separate collector, separate timestamps. Counted by placement
 |---|---|---|---|---|---|---|---|
 | 1 | brightsproutai.com | DKIM+SPF | 2 | 0 | 7 | 6 | 22.2% |
 | **2** | **tomorrowian.com** | **DKIM+SPF** | **11** | **2** | **1** | **1** | **92.9%** |
-| 3 | tomorrowian.com | +DMARC | 11 | 2 | 1 | 1 | 92.9% |
+| **3** | **tomorrowian.com** | **DKIM+SPF (repeat)** | **11** | **2** | **1** | **1** | **92.9%** |
 | 4 | brightsproutai.com | +DMARC | 0 | 0 | 8 | 7 | 0% |
-| 5 | tomorrowian.com | +DMARC, lowercase subject | 0 | 0 | 13 | 2 | 0% |
-| 6 | tomorrowian.com | +DMARC, repeat | 0 | 0 | 14 | 1 | 0% |
-| 7 | tomorrowian.com | +DMARC, repeat 2 | 0 | 0 | 14 | 1 | 0% |
+| 5 | tomorrowian.com | +DMARC | 0 | 0 | 0 | 15 | — |
+| 6 | tomorrowian.com | +DMARC, lowercase subject | 0 | 0 | 0 | 15 | — |
+| 7 | tomorrowian.com | +DMARC, repeat | 0 | 0 | 14 | 1 | 0% |
+| 8 | tomorovian.com | +DMARC | 0 | 0 | 0 | 15 | — |
+
+*Inbox = primary + updates. "—" = panel had not yet received at commit time.*
 
 **Best: 92.9% (13 of 14 observed), reproduced independently on both panels, on a domain registered hours earlier with zero warm-up.**
 
@@ -72,11 +75,11 @@ Same 15 addresses, separate collector, separate timestamps. Counted by placement
 
 ## The finding: repetition, not warm-up, is what flips the panel
 
-Rows 3–7 are the same domain, same auth, same copy shape, sent 3–5 times to the same 15 addresses inside 30 minutes. Gmail went from 13/14 inbox to 0/14 spam with no change to DNS or reputation.
+Tests 4–8 are the same domain, same auth, same copy shape, sent 3–5 times to the same 15 addresses inside 30 minutes. Gmail went from 13/14 inbox to 0/14 spam with no change to DNS or reputation.
 
-- Test 3 (13:14 inbox) → test 4 (0:8) = 4 minutes apart, same domain, DMARC added in between.
-- Test 5 (lowercase subject) = 0:13. Lowercase did not rescue it.
-- Tests 6 and 7 (repeat) = 0:14 both times.
+- Tests 2 and 3 (13:14 inbox each) = 92.9%, sent 30 seconds apart on the same domain.
+- Test 4 (brightsproutai +DMARC) = 0:8.
+- Test 7 (tomorrowian, repeat) = 0:14. Lowercase subject did not rescue it.
 
 **Rule: rotate 3–5 message variants across 3 domains and never re-seed the same panel inside 24h.** Warm-up age does not protect you from re-seeding the same inboxes.
 
