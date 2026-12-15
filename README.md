@@ -46,11 +46,14 @@ Three domains registered 2026-12-15, 3 inboxes, tracking off, DKIM + SPF + DMARC
 |---|---|---|---|---|---|---|
 | 1 | brightsproutai.com | DKIM+SPF | 2 | 7 | 6 | 22.2% |
 | **2** | **tomorrowian.com** | **DKIM+SPF** | **13** | **1** | **1** | **92.9%** |
-| 3 | tomorrowian.com | +DMARC | 13 | 1 | 1 | 92.9% |
+| **3** | **tomorrowian.com** | **DKIM+SPF (repeat)** | **13** | **1** | **1** | **92.9%** |
 | 4 | brightsproutai.com | +DMARC | 0 | 8 | 7 | 0% |
-| 5 | tomorrowian.com | +DMARC, lowercase subject | 0 | 13 | 2 | 0% |
-| 6 | tomorrowian.com | +DMARC, repeat | 0 | 14 | 1 | 0% |
-| 7 | tomorrowian.com | +DMARC, repeat 2 | 0 | 14 | 1 | 0% |
+| 5 | tomorrowian.com | +DMARC | 0 | 0 | 15 | — |
+| 6 | tomorrowian.com | +DMARC, lowercase subject | 0 | 0 | 15 | — |
+| 7 | tomorrowian.com | +DMARC, repeat | 0 | 14 | 1 | 0% |
+| 8 | tomorovian.com | +DMARC | 0 | 0 | 15 | — |
+
+*Inbox = primary + updates. "—" = no observation yet at time of commit (seed panel had not yet received).*
 
 **Best measured: 92.9% (13 of 14 observed) on a domain hours old with zero warm-up.**
 
