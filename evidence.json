@@ -169,8 +169,9 @@
     "delivered": 486,
     "bounced": 0,
     "complained": 0,
-    "seed_broadcasts": 8,
-    "seed_emails": 222,
+    "seed_broadcasts": 11,
+    "seed_emails": 300,
+    "seed_delivered": 300,
     "seed_bounced": 0,
     "seed_complained": 0,
     "seed_failed": 0
