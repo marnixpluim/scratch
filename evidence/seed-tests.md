@@ -92,21 +92,22 @@ GET /emails/metrics 2026-12-15 → 2026-12-15
 Totals: sent 515, delivered 486, bounced 0, complained 0
 ```
 
-Seed broadcasts specifically (8 broadcasts, 222 emails):
+Seed broadcasts specifically — **11 broadcasts, 300 emails** (Resend metrics, 2026-12-15 23:55 UTC):
 
 | Broadcast | Sent | Delivered | Bounced | Complained | Failed |
 |---|---|---|---|---|---|
 | Seed Placement Test | 24 | 24 | 0 | 0 | 0 |
-| Seed Placement Fresh Domain | 28 | 28 | 0 | 0 | 0 |
-| Seed Placement Fresh Domain 2 | 28 | 28 | 0 | 0 | 0 |
+| Seed Placement Fresh Domain | 29 | 29 | 0 | 0 | 0 |
+| Seed Placement Fresh Domain 2 | 29 | 29 | 0 | 0 | 0 |
 | Seed Placement DMARC | 22 | 22 | 0 | 0 | 0 |
-| Warmup 1 | 27 | 27 | 0 | 0 | 0 |
+| Warmup 1 | 28 | 28 | 0 | 0 | 0 |
 | Warmup 2 | 27 | 27 | 0 | 0 | 0 |
 | Warmup 3 | 28 | 28 | 0 | 0 | 0 |
 | Seed Placement Personal | 28 | 28 | 0 | 0 | 0 |
-| Seed Placement Lowercase | 26 | 26 | 0 | 0 | 0 |
+| Seed Placement Lowercase | 27 | 27 | 0 | 0 | 0 |
 | Seed Placement Repeat Control | 29 | 29 | 0 | 0 | 0 |
-| **Total** | **222+** | **222+** | **0** | **0** | **0** |
+| Seed Placement Tomorovian | 29 | 29 | 0 | 0 | 0 |
+| **Total** | **300** | **300** | **0** | **0** | **0** |
 
 **0 hard bounces and 0 complaints across every send.** Resend's own thresholds are <4% bounce and <0.08% complaint.
 
