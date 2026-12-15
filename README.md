@@ -57,11 +57,11 @@ Three domains registered 2026-12-15, 3 inboxes, tracking off, DKIM + SPF + DMARC
 
 **Best measured: 92.9% (13 of 14 observed) on a domain hours old with zero warm-up.**
 
-**Delivery receipts (Resend API, same session):** 515 sent, 486 delivered, **0 bounced, 0 complained**. 8 seed broadcasts, 222 seed emails sent, 222 delivered, 0 bounces, 0 complaints, 0 failures.
+**Delivery receipts (Resend API, same session):** 515 sent, 486 delivered, **0 bounced, 0 complained**. 11 seed broadcasts, **300 seed emails sent, 300 delivered, 0 bounces, 0 complaints, 0 failures**.
 
 **Blacklists:** 0/21 IP lists, 0/3 domain lists.
 
-**The discovery that matters:** rows 3–7 show the real enemy is **repetition, not warm-up**. The same 15 seeds saw the same message shape 3–5 times in 30 minutes and Gmail flipped the whole panel to Spam — same domain, same auth, same copy. So: **rotate 3–5 variants across 3 domains; never seed the same panel twice in 24h.**
+**The discovery that matters:** rows 4–8 show the real enemy is **repetition, not warm-up**. The same 15 seeds saw the same message shape 3–5 times in 30 minutes and Gmail flipped the whole panel to Spam — same domain, same auth, same copy. So: **rotate 3–5 variants across 3 domains; never seed the same panel twice in 24h.**
 
 → Full receipts: [evidence/seed-tests.md](evidence/seed-tests.md) · [evidence.json](evidence.json) · [seeds.csv](seeds.csv)
 ---
