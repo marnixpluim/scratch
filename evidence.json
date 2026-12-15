@@ -55,19 +55,38 @@
       "domain": "brightsproutai.com",
       "auth": "DKIM+SPF",
       "subject": "Quick question est-12b5009f564e7f0330d30f56",
-      "panel": "email-spam-tester",
-      "gmail_inbox": 13,
-      "gmail_spam": 1,
-      "gmail_pending": 1,
-      "inbox_pct": 92.9,
-      "fleet_inbox": 5,
-      "fleet_spam": 6,
-      "slug": "qSaYdBXkUkGd82KGCpByukM9P_3DxEyh"
+      "panel": "gmass",
+      "primary": 2,
+      "updates": 0,
+      "spam": 7,
+      "no_match": 6,
+      "inbox_pct": 22.2,
+      "slug": "qSaYdBXkUkGd82KGCpByukM9P_3DxEyh",
+      "est_panel": {
+        "gmail_inbox": 13,
+        "gmail_spam": 1,
+        "gmail_pending": 1,
+        "inbox_pct": 92.9,
+        "fleet_inbox": 5,
+        "fleet_spam": 6
+      }
     },
     {
       "id": 2,
       "domain": "tomorrowian.com",
       "auth": "DKIM+SPF",
+      "subject": "Quick question est-d1cbe99cca1c219608606eb7",
+      "panel": "gmass",
+      "primary": 11,
+      "updates": 2,
+      "spam": 1,
+      "no_match": 1,
+      "inbox_pct": 92.9
+    },
+    {
+      "id": 3,
+      "domain": "tomorrowian.com",
+      "auth": "DKIM+SPF (repeat)",
       "subject": "Quick question est-aa5ec345292376d12fbbbc01",
       "panel": "gmass",
       "primary": 11,
@@ -76,19 +95,6 @@
       "no_match": 1,
       "inbox_pct": 92.9,
       "slug": "5iFq3apwlPLrRuLhk8hu-5vEjR4Y-yo5"
-    },
-    {
-      "id": 3,
-      "domain": "tomorrowian.com",
-      "auth": "DKIM+SPF+DMARC",
-      "subject": "Quick question est-fe48cdf989efcd75e49e3a10",
-      "panel": "gmass",
-      "primary": 0,
-      "updates": 0,
-      "spam": 8,
-      "no_match": 7,
-      "inbox_pct": 0,
-      "slug": "O7UvopD0ZxkygiuTOPPOoe5fkSPXoYJS"
     },
     {
       "id": 4,
@@ -100,23 +106,37 @@
       "updates": 0,
       "spam": 8,
       "no_match": 7,
-      "inbox_pct": 0
+      "inbox_pct": 0,
+      "slug": "O7UvopD0ZxkygiuTOPPOoe5fkSPXoYJS"
     },
     {
       "id": 5,
+      "domain": "tomorrowian.com",
+      "auth": "DKIM+SPF+DMARC",
+      "subject": "Following up est-462ea642fc2de4de0f9bc704",
+      "panel": "gmass",
+      "primary": 0,
+      "updates": 0,
+      "spam": 0,
+      "no_match": 15,
+      "inbox_pct": null,
+      "slug": "4nfkRURwRgVMB8sATbCUHpebNYTMTsql"
+    },
+    {
+      "id": 6,
       "domain": "tomorrowian.com",
       "auth": "DKIM+SPF+DMARC",
       "subject": "following up est-29ee89a01032647094c8cded",
       "panel": "gmass",
       "primary": 0,
       "updates": 0,
-      "spam": 13,
-      "no_match": 2,
-      "inbox_pct": 0,
+      "spam": 0,
+      "no_match": 15,
+      "inbox_pct": null,
       "slug": "fDHqccjeRCwAv9xs8APzm2xhy6wFstRn"
     },
     {
-      "id": 6,
+      "id": 7,
       "domain": "tomorrowian.com",
       "auth": "DKIM+SPF+DMARC",
       "subject": "Quick question est-26fb877a52e623d62653e991",
@@ -129,16 +149,16 @@
       "slug": "pS9OeLVY86oVtDhreniYfSUyN3TDO6zi"
     },
     {
-      "id": 7,
-      "domain": "tomorrowian.com",
+      "id": 8,
+      "domain": "tomorovian.com",
       "auth": "DKIM+SPF+DMARC",
       "subject": "Quick question est-2d195a2d437b01dbe87ca3d2",
       "panel": "gmass",
       "primary": 0,
       "updates": 0,
-      "spam": 14,
-      "no_match": 1,
-      "inbox_pct": 0,
+      "spam": 0,
+      "no_match": 15,
+      "inbox_pct": null,
       "slug": "3RiJDPxgwhQ-Ydf6TV8YbwbV-ZEzm-gm"
     }
   ],
