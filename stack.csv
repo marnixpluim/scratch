@@ -1,0 +1,12 @@
+layer,pick,unit_price,monthly_at_1000_per_day,monthly_at_2000_per_day,notes
+domains,Vercel Registrar 3x .com,$11.90/yr each,2.98,2.98,3 domains x 3 inboxes; 42 subdomain CNAMEs
+esp_1,Resend Free,$0,0,0,3 domains 3 inboxes 100/day 3000/mo; broadcasts outside transactional cap
+esp_2,Brevo Free,$0,0,0,300/day 100k contacts
+esp_3,Mailtrap Free,$0,0,0,150/day 4000/mo
+esp_4,SMTP2GO Free,$0,0,0,200/day 1000/mo 5 domains
+esp_5,Amazon SES Essentials,$0.16/1000,0.00,0.20,no fixed fee; overflow only
+warmup,self-run seed traffic + real replies,$0,0,0,14 days 5 variants 20-30% reply
+sequencer,Resend Broadcasts API + cron,$0,0,0,no Instantly no Smartlead
+placement_test,email-spam-tester + GMass,$0,0,0,29 inboxes 15 providers; 100k free reports
+auth,DKIM + SPF + DMARC p=none,$0,0,0,auto-provisioned
+TOTAL,,,3.08,3.18,$0.06 per inbox-ready mailbox; $0.14 per 1000 emails
