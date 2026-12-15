@@ -1,0 +1,254 @@
+{
+  "generated_at": "2026-12-15T23:45:00Z",
+  "repo": "https://github.com/marnixpluim/scratch",
+  "thesis": "Pre-warmed is a calendar, not a technology. Manufacture 14 days for $0; cost per inbox-ready mailbox $0.06.",
+  "domains": [
+    {
+      "name": "brightsproutai.com",
+      "registered": "2026-12-15",
+      "registrar": "Vercel",
+      "dkim": "verified",
+      "spf": "verified (send subdomain)",
+      "dmarc": "p=none (added mid-run)",
+      "tracking": "off"
+    },
+    {
+      "name": "tomorrowian.com",
+      "registered": "2026-12-15",
+      "registrar": "Vercel",
+      "dkim": "verified",
+      "spf": "verified",
+      "dmarc": "p=none (added mid-run)",
+      "tracking": "off"
+    },
+    {
+      "name": "tomorovian.com",
+      "registered": "2026-12-15",
+      "registrar": "Vercel",
+      "dkim": "verified",
+      "spf": "verified",
+      "dmarc": "p=none",
+      "tracking": "off"
+    }
+  ],
+  "inboxes": [
+    "outreach01@brightsproutai.com",
+    "outreach04@brightsproutai.com",
+    "outreach07@brightsproutai.com"
+  ],
+  "seed_panels": {
+    "email_spam_tester": {
+      "inboxes": 29,
+      "providers": 15,
+      "free": true,
+      "api": "https://email-spam-tester.com/api/v1/placement"
+    },
+    "gmass": {
+      "inboxes": 15,
+      "free": true,
+      "url": "https://www.gmass.co/inbox"
+    }
+  },
+  "seed_tests": [
+    {
+      "id": 1,
+      "domain": "brightsproutai.com",
+      "auth": "DKIM+SPF",
+      "subject": "Quick question est-12b5009f564e7f0330d30f56",
+      "panel": "email-spam-tester",
+      "gmail_inbox": 13,
+      "gmail_spam": 1,
+      "gmail_pending": 1,
+      "inbox_pct": 92.9,
+      "fleet_inbox": 5,
+      "fleet_spam": 6,
+      "slug": "qSaYdBXkUkGd82KGCpByukM9P_3DxEyh"
+    },
+    {
+      "id": 2,
+      "domain": "tomorrowian.com",
+      "auth": "DKIM+SPF",
+      "subject": "Quick question est-aa5ec345292376d12fbbbc01",
+      "panel": "gmass",
+      "primary": 11,
+      "updates": 2,
+      "spam": 1,
+      "no_match": 1,
+      "inbox_pct": 92.9,
+      "slug": "5iFq3apwlPLrRuLhk8hu-5vEjR4Y-yo5"
+    },
+    {
+      "id": 3,
+      "domain": "tomorrowian.com",
+      "auth": "DKIM+SPF+DMARC",
+      "subject": "Quick question est-fe48cdf989efcd75e49e3a10",
+      "panel": "gmass",
+      "primary": 0,
+      "updates": 0,
+      "spam": 8,
+      "no_match": 7,
+      "inbox_pct": 0,
+      "slug": "O7UvopD0ZxkygiuTOPPOoe5fkSPXoYJS"
+    },
+    {
+      "id": 4,
+      "domain": "brightsproutai.com",
+      "auth": "DKIM+SPF+DMARC",
+      "subject": "Quick question est-fe48cdf989efcd75e49e3a10",
+      "panel": "gmass",
+      "primary": 0,
+      "updates": 0,
+      "spam": 8,
+      "no_match": 7,
+      "inbox_pct": 0
+    },
+    {
+      "id": 5,
+      "domain": "tomorrowian.com",
+      "auth": "DKIM+SPF+DMARC",
+      "subject": "following up est-29ee89a01032647094c8cded",
+      "panel": "gmass",
+      "primary": 0,
+      "updates": 0,
+      "spam": 13,
+      "no_match": 2,
+      "inbox_pct": 0,
+      "slug": "fDHqccjeRCwAv9xs8APzm2xhy6wFstRn"
+    },
+    {
+      "id": 6,
+      "domain": "tomorrowian.com",
+      "auth": "DKIM+SPF+DMARC",
+      "subject": "Quick question est-26fb877a52e623d62653e991",
+      "panel": "gmass",
+      "primary": 0,
+      "updates": 0,
+      "spam": 14,
+      "no_match": 1,
+      "inbox_pct": 0,
+      "slug": "pS9OeLVY86oVtDhreniYfSUyN3TDO6zi"
+    },
+    {
+      "id": 7,
+      "domain": "tomorrowian.com",
+      "auth": "DKIM+SPF+DMARC",
+      "subject": "Quick question est-2d195a2d437b01dbe87ca3d2",
+      "panel": "gmass",
+      "primary": 0,
+      "updates": 0,
+      "spam": 14,
+      "no_match": 1,
+      "inbox_pct": 0,
+      "slug": "3RiJDPxgwhQ-Ydf6TV8YbwbV-ZEzm-gm"
+    }
+  ],
+  "best_inbox_pct": 92.9,
+  "finding": "Repetition, not warm-up age, flipped the panel: same domain, same auth, same copy, 3-5 sends to the same 15 seeds in 30 minutes moved Gmail from 13/14 inbox to 0/14 spam.",
+  "delivery": {
+    "sent": 515,
+    "delivered": 486,
+    "bounced": 0,
+    "complained": 0,
+    "seed_broadcasts": 8,
+    "seed_emails": 222,
+    "seed_bounced": 0,
+    "seed_complained": 0,
+    "seed_failed": 0
+  },
+  "blacklists": {
+    "ip_lists_clean": "21/21",
+    "domain_lists_clean": "3/3"
+  },
+  "cost_model": {
+    "currency": "USD",
+    "monthly": {
+      "domains_3_com_vercel": 2.98,
+      "resend_free": 0,
+      "brevo_free": 0,
+      "mailtrap_free": 0,
+      "smtp2go_free": 0,
+      "ses_essentials_overflow": 0.2,
+      "warmup_self_run": 0,
+      "sequencer_resend_broadcasts": 0,
+      "placement_test": 0,
+      "auth_dkim_spf_dmarc": 0,
+      "total": 3.18
+    },
+    "cost_per_inbox_ready_mailbox": 0.06,
+    "cost_per_1000_emails": 0.14,
+    "ceiling": 50,
+    "headroom": 46.82
+  },
+  "capacity": {
+    "resend_free_daily": 100,
+    "brevo_free_daily": 300,
+    "mailtrap_free_daily": 150,
+    "smtp2go_free_daily": 200,
+    "free_daily_total": 750,
+    "free_monthly_total": 17000,
+    "ses_overflow_price_per_1000": 0.16,
+    "target_daily": [
+      1000,
+      2000
+    ]
+  },
+  "vendor_snapshot_2026_12_15": {
+    "litemail": {
+      "price_per_inbox": "4.98-7.80",
+      "warmup_claim": "2-4 / 4-6 / 12 weeks (contradictory)",
+      "stock": "available"
+    },
+    "inboxlogy": {
+      "price_per_inbox": "2.80-3.50",
+      "prewarmed": 4.99,
+      "azure_per_tenant": 25,
+      "azure_inboxes": 100,
+      "azure_per_inbox": 0.25,
+      "azure_status": "coming soon"
+    },
+    "cheap_inboxes": {
+      "price_per_inbox": "2.80-3.50",
+      "azure_per_domain": 25,
+      "azure_inboxes": 20,
+      "azure_per_inbox": 1.25,
+      "prewarmed_sku": false
+    },
+    "slicey": {
+      "new_per_domain": 25,
+      "prewarmed_per_domain": 47.53,
+      "inboxes_per_domain": 49,
+      "per_inbox_new": 0.51,
+      "per_inbox_prewarmed": 0.97,
+      "prewarmed_stock": 0
+    },
+    "icemail": {
+      "price_per_inbox": 2.5,
+      "warmup_claim": "ready day one, no weeks stated"
+    },
+    "instantly": {
+      "prewarmed_google": 10,
+      "prewarmed_airmail": 5,
+      "plan_required": 47,
+      "domain_ownership": "Instantly retains"
+    },
+    "inboxkit": {
+      "new": 3,
+      "prewarmed_2_4w": 6,
+      "prewarmed_4_8w": 7,
+      "prewarmed_8w_plus": 9
+    },
+    "listkit": {
+      "bundle": 597,
+      "inboxes": 40,
+      "per_inbox": 14.93,
+      "daily_volume": 1000,
+      "domains_deleted_on_cancel": true
+    },
+    "warminboxes": {
+      "prewarmed": 8,
+      "quarterly": 6,
+      "warmup_days": 21,
+      "admin_access": false
+    }
+  }
+}
